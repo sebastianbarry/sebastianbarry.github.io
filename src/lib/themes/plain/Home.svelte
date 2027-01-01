@@ -8,6 +8,7 @@
   <h1>{profile.name}</h1>
   <p class="tagline">{profile.tagline}</p>
   <p>{profile.location}</p>
+  <p><a href="/resources/Resume%20v8%20-%20Sebastian%20Barry.pdf" target="_blank" rel="noreferrer">View résumé (PDF)</a></p>
 </section>
 
 <section>
