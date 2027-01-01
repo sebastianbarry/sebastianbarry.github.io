@@ -18,14 +18,17 @@ Unknown categories must still render with a generic building.
 Pick the theme from `?theme=`, then the saved choice, then random among playable themes (only `town` for now). `plain` is never random.
 
 ## Town theme
-- Real 3D, angled top-down follow camera, map larger than the screen. Low-poly, warm, cohesive.
-- A shop plaza with a fountain, paths, trees, lamps and one building per category.
-- Buildings: Office (work), Workshop (projects), Gallery (art), Record shop (music).
-- GitHub and LinkedIn are signposts that ask before opening a new tab.
-- Walk to a door to enter. Start with one shared interior layout, restyled per category, with one interactable per item.
-- Interacting with an item opens an HTML panel (screenshots, text, skills, links), not text drawn in 3D.
-- 3 NPCs with short dialogue from `content/npcs.yaml`.
-- Dynamic lighting: slow day/night cycle, sun shadows, lamps and windows that glow at night, a toggle to fix the time.
+- HD-2D town: Three.js with an angled top-down follow camera, 32px tiled ground, upright nearest-neighbor sprites, and a map larger than the screen.
+- The plaza has a fountain in the center, four category stalls around it, two buildings behind, lamps at the corners, grass and cobble tiles.
+- `static/art/town/` supplies all town art. Replacing a same-size PNG needs no code change. Paths, sizes and light positions live in `town-art.ts`.
+- Player and guide sprites use 32x32 frames in a 3-column sheet: idle, step, step across down/left/right/up rows. Walking animates the step frames.
+- Dusk is the default: cool purple ambient light, warm lamp and window point lights, soft shadows, bloom, subtle top/bottom tilt-shift blur and drifting motes.
+- A low-quality toggle disables post-processing and uses a lower pixel ratio; it also reduces shadow cost.
+- The guide stands near the spawn. Keyboard E/Enter near the guide, mouse/touch click on the guide, or the touch Interact button opens the pixel dialogue box.
+- Dialogue: "Hello, welcome to Sebastian's portfolio!" Choices: "OK", "Thanks", "I'm excited to be here!" Each closes the box.
+- Stalls are visual for now. Opening stalls and category routing comes later.
+- GitHub and LinkedIn signposts remain planned.
+- Interiors, item panels and category routing remain planned.
 
 ## Controls
 - Desktop: WASD/arrows or click to move, E/Enter to interact, Esc to close.
