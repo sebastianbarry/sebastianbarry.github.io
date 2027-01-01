@@ -2,7 +2,7 @@ import type { Component } from 'svelte';
 import Home from '../themes/plain/Home.svelte';
 import Category from '../themes/plain/Category.svelte';
 import Item from '../themes/plain/Item.svelte';
-import TownPlaceholder from '../themes/town/TownPlaceholder.svelte';
+import TownView from '../themes/town/TownView.svelte';
 
 export type Theme = {
   id: string;
@@ -25,10 +25,10 @@ export const themes: Record<string, Theme> = {
   town: {
     id: 'town',
     name: 'Town',
-    playable: false,
-    Home: TownPlaceholder,
-    Category: TownPlaceholder,
-    Item: TownPlaceholder
+    playable: true,
+    Home: TownView,
+    Category: TownView,
+    Item: TownView
   }
 };
 
