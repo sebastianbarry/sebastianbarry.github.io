@@ -1,0 +1,8 @@
+name: Sebastian Barry
+location: Denver, CO
+tagline: "TODO"
+skills:
+  languages: [Python, JavaScript, TypeScript, React, Angular, Svelte, Node.js, C#/.NET, Java, SQL, HTML/CSS]
+  data_devops: [PostgreSQL, MySQL, MongoDB, Docker, CI/CD, Azure DevOps]
+  design: [Figma prototyping, UX design]
+education: "BS Computer Science, University of Colorado Denver, Dec 2023"
