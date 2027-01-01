@@ -1,0 +1,6 @@
+- { id: work, title: Professional work, building: office }
+- { id: projects, title: Games and projects, building: workshop, subcategories: [data-science, uiux, games] }
+- { id: art, title: Visual art and photography, building: gallery, subcategories: [portraits, modeling, lookbooks] }
+- { id: music, title: Music, building: record-shop }
+- { id: github, title: GitHub, url: "https://github.com/sebastianbarry" }
+- { id: linkedin, title: LinkedIn, url: "https://www.linkedin.com/in/sebastian-barry" }

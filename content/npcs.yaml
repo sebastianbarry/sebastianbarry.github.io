@@ -1,0 +1,4 @@
+# Replace with your own voice
+- { id: guide, name: Guide, lines: ["Welcome! Walk up to any door to look inside.", "In a hurry? Open the map."] }
+- { id: shopkeeper, name: Shopkeeper, lines: ["TODO"] }
+- { id: musician, name: Musician, lines: ["TODO"] }
